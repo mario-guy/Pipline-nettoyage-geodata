@@ -1,0 +1,9 @@
+streamlit>=1.59
+streamlit-folium>=0.20
+folium>=0.15
+plotly>=5.20
+geopandas>=1.1
+shapely>=2.0
+pandas>=2.0
+numpy
+openpyxl
